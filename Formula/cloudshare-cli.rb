@@ -2,7 +2,7 @@ class CloudshareCli < Formula
   desc "Upload files to your S3-compatible bucket through the CloudShare Mac app"
   homepage "https://github.com/Forever-Young/homebrew-tap"
   url "https://github.com/Forever-Young/homebrew-tap/releases/download/cloudshare-cli-1.1/cloudshare-cli-1.1.zip"
-  sha256 "cb553de3a4a3506cf02a8eafa326f831960a7544b373ef1642b2eacf5f121d83"
+  sha256 "3190db0d852394f0c202ed87a2f6a73156c530de0f9d8509bc554b7c03a243f8"
 
   depends_on macos: :sequoia
 
